@@ -1,6 +1,6 @@
 /**
  * 前端应用启动入口。
- * 这里创建 Vue 应用，依次安装路由、状态管理、Element Plus 和全局样式。
+ * 当前处于组件库渐进迁移阶段：导航优先采用 Arco Design Vue，其他业务页面仍保留 Element Plus。
  * 新增全局插件时应在挂载 app 之前完成注册。
  */
 // import { createApp } from 'vue'
@@ -22,7 +22,9 @@
 import { createApp } from 'vue'
 import App from './App.vue'
 import router from './router'
-import pinia from './store'  // 假设 store/index.ts 导出了 pinia
+import pinia from './store'
+import ArcoVue from '@arco-design/web-vue'
+import '@arco-design/web-vue/dist/arco.css'
 import ElementPlus from 'element-plus'
 import 'element-plus/dist/index.css'
 import zhCn from 'element-plus/es/locale/lang/zh-cn'
@@ -37,5 +39,6 @@ for (const [key, component] of Object.entries(ElementPlusIconsVue)) {
 
 app.use(pinia)
 app.use(router)
+app.use(ArcoVue)
 app.use(ElementPlus, { locale: zhCn })
 app.mount('#app')
