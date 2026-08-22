@@ -1,0 +1,80 @@
+/*
+ * 后台主题变量与主题覆盖。
+ * 集中维护主色、文字色、边框色等视觉变量，方便整体换肤。
+ * 新颜色应优先定义为变量，不要在多个页面重复写固定色值。
+ */
+// 主题变量
+:root {
+  // 侧边栏颜色
+  --sidebar-bg: #2c3e50;
+  --sidebar-bg-dark: #1a2632;
+  --sidebar-text: #ecf0f1;
+  --sidebar-text-active: #3498db;
+  --sidebar-item-hover: #34495e;
+
+  // 主色调
+  --primary-color: #3498db;
+  --primary-color-light: #5dade2;
+  --primary-color-dark: #2c81ba;
+
+  // 成功/警告/错误色
+  --success-color: #2ecc71;
+  --warning-color: #f39c12;
+  --danger-color: #e74c3c;
+
+  // 背景色
+  --bg-color: #ecf0f1;
+  --card-bg: #ffffff;
+
+  // 文字色
+  --text-primary: #2c3e50;
+  --text-secondary: #7f8c8d;
+  --text-disabled: #bdc3c7;
+
+  // 边框色
+  --border-color: #e8eef2;
+}
+
+// 深灰色主题
+.dark-gray-theme {
+  --sidebar-bg: #3a3f44;
+  --sidebar-bg-dark: #2c2e33;
+  --sidebar-text: #c8c9cc;
+  --sidebar-text-active: #8eb4d4;
+  --sidebar-item-hover: #4a4f55;
+
+  --primary-color: #8eb4d4;
+  --primary-color-light: #a8c6df;
+  --primary-color-dark: #6a90ad;
+
+  --bg-color: #2c2e33;
+  --card-bg: #3a3f44;
+
+  --text-primary: #ecf0f1;
+  --text-secondary: #bdc3c7;
+  --text-disabled: #7f8c8d;
+
+  --border-color: #4a4f55;
+}
+
+// 中企动力风格
+.zd-theme {
+  --sidebar-bg: #5a5e66;
+  --sidebar-bg-dark: #4a4e56;
+  --sidebar-text: #e6e6e6;
+  --sidebar-text-active: #ffd04b;
+  --sidebar-item-hover: #6a6e76;
+
+  --primary-color: #ffd04b;
+  --primary-color-light: #ffe084;
+  --primary-color-dark: #d4b03c;
+
+  --bg-color: #f0f2f5;
+  --card-bg: #ffffff;
+
+  --text-primary: #2c3e50;
+  --text-secondary: #7f8c8d;
+  --text-disabled: #bdc3c7;
+
+  --border-color: #e8eef2;
+}

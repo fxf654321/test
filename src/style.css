@@ -1,0 +1,50 @@
+/*
+ * Vite 初始全局样式。
+ * 定义基础字体、颜色和页面默认布局；业务组件的局部样式应写在对应 Vue 文件中。
+ * 修改这里会影响整个后台，请优先使用更具体的选择器，避免覆盖 Element Plus。
+ */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
+
+/* Element Plus 覆盖样式 */
+.el-main {
+  background-color: #f0f2f5 !important;
+  padding: 20px !important;
+}
+
+.el-card {
+  border-radius: 8px !important;
+  border: none !important;
+  box-shadow: 0 1px 4px rgba(0,21,41,.08) !important;
+  margin-bottom: 20px;
+}
+
+.el-header {
+  padding: 0 !important;
+  height: 60px !important;
+}
+
+.el-aside {
+  height: 100%;
+  background-color: #304156;
+}
+
+.layout-container {
+  height: 100vh;
+}

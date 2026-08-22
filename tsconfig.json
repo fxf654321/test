@@ -1,0 +1,8 @@
+// TypeScript 根配置：只负责引用浏览器端和构建工具两套子配置。
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}
